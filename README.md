@@ -1,136 +1,140 @@
-# Hey, I'm Rajni Khairwar 👋
+ <div align="center">
 
-### Full Stack Developer | MERN Stack | AI-Powered Applications
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:35206B,100:6D5DFB&height=200&section=header&text=Rajni%20Khairwar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20AI&descAlignY=60&descSize=17" width="100%" />
 
-I’m a BCA student at Eternal University, passionate about building practical, scalable, and user-focused web applications.
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Building+Real-World+Web+Applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Exploring+AI-Powered+Applications;Learning%2C+Building%2C+Improving." alt="Typing animation" />
+</a>
 
-I enjoy turning ideas into working products, from designing responsive interfaces to developing backend APIs, managing databases, and integrating AI capabilities.
+<p>
+<a href="https://github.com/rajni978"><img src="https://img.shields.io/badge/GitHub-rajni978-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://www.linkedin.com/in/rajni-khairwar-914bb5376/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Internships-7C3AED?style=for-the-badge" />
+</p>
 
-Currently, I'm focused on strengthening my software engineering fundamentals, building real-world applications, and preparing for opportunities in software development.
-
-- 🎓 BCA Student at Eternal University, Baru Sahib
-- 💻 Full Stack Development with the MERN Stack
-- 🚀 Building practical web applications
-- 🤖 Exploring AI-powered applications with Google Gemini
-- 🧠 Practicing Data Structures & Algorithms using Python
-- 💼 Open to Software Development Internships
-- 🤝 Interested in collaborating on meaningful projects
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👩‍💻 About Me
 
-**Languages**
+I'm **Rajni Khairwar**, a BCA student at Eternal University and an aspiring Software Engineer interested in building useful, scalable web applications.
 
+I enjoy working across the full development lifecycle, from designing responsive interfaces to building REST APIs, integrating databases, implementing authentication, and exploring AI-powered features.
 
+I believe in learning by building, understanding the code behind my projects, and continuously improving my engineering skills.
 
-**Frontend Development**
+- 🎓 BCA Student | Eternal University, Baru Sahib
+- 💻 Full Stack Web Development | MERN Stack
+- 🚀 Building practical, real-world applications
+- 🤖 Exploring Google Gemini and AI integration
+- 🧠 Data Structures & Algorithms with Python
+- 🤝 Team collaboration and problem-solving
+- 💼 Open to Software Development Internships
 
+---
 
+## ⚡ My Tech Arsenal
 
-React.js • React Hooks • React Router • Responsive Design • API Integration
+<div align="center">
 
-**Backend Development**
+### Programming Languages
 
+<img src="https://skillicons.dev/icons?i=js,python" />
 
+### Frontend Development
 
-Node.js • Express.js • REST APIs • JWT • bcrypt • MVC Architecture
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
 
-**Databases**
+### Backend Development
 
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 
+### Databases
 
-MongoDB • Mongoose • MySQL
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 
-**Tools & Platforms**
+### Tools & Platforms
 
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel" />
 
+</div>
 
-Git • GitHub • Postman • VS Code • Vercel • Render
-
-**AI & Integration**
-
-- Google Gemini API
-- AI-powered application development
-- Third-party API integration
+**Additional skills:** React Hooks, React Router, REST APIs, JWT, bcrypt, Mongoose, MVC Architecture, CRUD, API Integration, Google Gemini API.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. CollabSphere
+### 01 | CollabSphere
 
 **AI-Powered Developer Collaboration Platform**
 
-A full-stack platform designed to help developers organize projects, collaborate with team members, and manage technical notes with AI assistance.
+A full-stack platform that helps developers organize projects, collaborate with team members, and manage technical notes with AI assistance.
 
-**Key Features**
-
-- JWT-based authentication and secure authorization
+**Highlights**
+- Secure authentication using JWT and bcrypt
 - Project creation and team collaboration
-- Markdown-based notes management
-- AI-powered note explanation and improvement
+- Markdown notes management
+- Gemini-powered note explanation and improvement
 - File upload and preview
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • Gemini AI
+**Built with:** React.js · Node.js · Express.js · MongoDB · Gemini AI
 
-🔗 [Live Demo](https://collab-sphere-three-lyart.vercel.app/)
+[🌐 Live Application](https://collab-sphere-three-lyart.vercel.app/)
 
 ---
 
-### 02. Feedback Manager
+### 02 | Feedback Manager
 
 **Full Stack Feedback Management Application**
 
-An interactive application for collecting, managing, and organizing user feedback and ratings.
+An application for collecting, managing, and organizing user feedback, ratings, and comments.
 
-**Key Features**
-
-- REST API development
+**Highlights**
+- RESTful API development
 - Feedback CRUD operations
 - Frontend and backend integration
 - MongoDB database management
 - Backend deployment
 
-**Tech:** React.js • Node.js • Express.js • MongoDB
+**Built with:** React.js · Node.js · Express.js · MongoDB
 
-🔗 [Live Demo](https://feedback-manager-frontend.vercel.app/)
+[🌐 Live Application](https://feedback-manager-frontend.vercel.app/)
 
 ---
 
-### 03. Ask Gemini
+### 03 | Ask Gemini
 
 **AI-Powered Web Application**
 
-An interactive application that integrates Google's Gemini API to generate AI-powered responses.
+An interactive application integrating Google's Gemini API to provide AI-powered responses.
 
-**Key Features**
-
+**Highlights**
 - Gemini API integration
 - Interactive user interface
-- AI-powered responses
+- AI-powered response generation
 - API integration and application logic
 
-**Tech:** React.js • JavaScript • Gemini API
+**Built with:** React.js · JavaScript · Gemini API
 
-🔗 [Live Demo](https://rajni978.github.io/ask-gemini/)
+[🌐 Live Application](https://rajni978.github.io/ask-gemini/)
 
 ---
 
-### 04. JALSETU
+### 04 | JALSETU
 
 **Community-Powered Water Intelligence Platform**
 
-A collaborative project developed for the Code4Nature Challenge 2026 to promote water intelligence and environmental awareness.
+A collaborative solution developed for the Code4Nature Challenge 2026 to support water intelligence and environmental awareness.
 
-**Key Contributions**
-
+**Highlights**
 - Frontend and backend development
 - Application component integration
 - Exploration of rainfall and groundwater datasets
-- Team collaboration and solution development
+- Collaborative solution development
 
-**Tech:** React.js • Node.js • Express.js • MongoDB
+**Built with:** React.js · Node.js · Express.js · MongoDB
 
 ---
 
@@ -140,59 +144,70 @@ A collaborative project developed for the Code4Nature Challenge 2026 to promote 
 
 *Student Leadership & Academic Support*
 
-- Supported fellow students in understanding technical and academic concepts.
-- Helped organize academic activities and collaborative learning sessions.
-- Assisted peers in resolving learning challenges.
-- Contributed to a positive and productive learning environment.
-- Developed communication, leadership, teamwork, and problem-solving skills.
+- Supported 69 learners in their academic journey.
+- Facilitated technical and academic learning activities.
+- Helped peers understand concepts and solve learning challenges.
+- Contributed to collaborative learning environments.
+- Strengthened leadership, communication, and problem-solving skills.
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=rajni978&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=rajni978\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rajni978&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rajni978\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=rajni978&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rajni978\&theme=tokyonight\&hide_border=true)" width="65%" /> \</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rajni978&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajni978&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=rajni978&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🌌 3D Contribution Graph
+## 🌌 My GitHub in 3D
 
-\<p align="center">   \<img src="./profile-3d-contrib/profile-night-rainbow\.svg" width="100%" alt="3D GitHub Contribution Graph" /> \</p>
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Rajni's animated 3D GitHub contribution graph" />
+
+</div>
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Currently Working On
 
-- Strengthening Data Structures & Algorithms using Python
-- Building production-ready full-stack applications
-- Improving backend architecture and API development
-- Learning software engineering best practices
+- Strengthening Data Structures & Algorithms with Python
+- Developing production-ready full-stack applications
+- Improving backend architecture and API design
+- Understanding authentication and application security
+- Learning clean code and software engineering practices
 - Preparing for software development internship opportunities
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Build Something Together
 
-I'm always interested in connecting with developers, learning from experienced engineers, and collaborating on interesting projects.
+I'm interested in connecting with developers, collaborating on meaningful projects, and learning from people in the software industry.
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/rajni-khairwar-914bb5376/](https://www.linkedin.com/in/rajni-khairwar-914bb5376/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/rajni978](https://github.com/rajni978)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/rajni-khairwar-914bb5376/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
 
-\<p align="center">
-&#x20; \<b>Building. Learning. Improving. One commit at a time. 🚀\</b>
-\</p>
+<a href="https://github.com/rajni978">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<br/><br/>
 
+**Building with purpose. Learning with consistency. Growing with every project.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5DFB,50:35206B,100:090A1A&height=110&section=footer" width="100%" />
+
+</div>
 
