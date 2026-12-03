@@ -172,7 +172,7 @@ A collaborative solution developed for the Code4Nature Challenge 2026 to support
 
 <div align="center">
 
-![3D Contributions](https://raw.githubusercontent.com/yoshi389111/github-profile-3d-contrib/main/docs/demo/profile-night-rainbow.svg)
+![My 3D Contributions](./profile-3d-contrib/profile-green-animate.svg)
 
 </div>
 
